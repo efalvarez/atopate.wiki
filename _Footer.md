@@ -1,3 +1,3 @@
-# Máster Universitario en Enxeñaría Informática
-# Universidade da Coruña
-# Arquitecturas e plataformas móbiles - 2019
+# Máster Universitario en Ingeniería Informática
+# Universidad de la Coruña
+# Arquitecturas y plataformas móviles - 2019
