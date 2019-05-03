@@ -1,6 +1,6 @@
 # Política de privacidad de **Atopate**
 
-Esta Aplicación recoge algunos Datos Personales de sus Usuarios.
+Atopate recoge algunos Datos Personales de sus Usuarios, exclusivos para el funcionamiento de la aplicación.
 
 
 ## Resumen de la política de privacidad
@@ -23,7 +23,10 @@ Esta Aplicación recoge algunos Datos Personales de sus Usuarios.
 
         *   ### Permisos sobre dispositivos para acceder a Datos Personales
 
-            Datos Personales: Permiso de ubicación aproximada (en modo continuo); Permiso de ubicación aproximada (en modo no continuo); Permiso para compartir a través de Bluetooth; Permiso para la cámara
+            *Datos Personales: Permiso de ubicación aproximada (en modo continuo); 
+            *Permiso de ubicación aproximada (en modo no continuo); 
+            *Permiso para compartir a través de Bluetooth; 
+            *Permiso para la cámara
 
 
     *   
@@ -32,7 +35,9 @@ Esta Aplicación recoge algunos Datos Personales de sus Usuarios.
 
         *   ### App Center
 
-            Datos Personales: Datos comunicados durante el uso del servicio; dirección de correo electrónico; distintas clases de Datos, según se especifica en la Política de Privacidad del servicio
+            Datos Personales: Datos comunicados durante el uso del servicio; 
+                              dirección de correo electrónico;
+                              distintas clases de Datos, según se especifica en la Política de Privacidad del servicio
 
 
 
@@ -44,14 +49,14 @@ Esta Aplicación recoge algunos Datos Personales de sus Usuarios.
 
 ## Clases de Datos recogidos
 
-Entre las clases de Datos Personales que recoge esta Aplicación, ya sea directamente o a través de terceros, se encuentran: posición geográfica; Datos comunicados durante el uso del servicio; dirección de correo electrónico; Permiso para la cámara; Permiso de ubicación aproximada (en modo continuo); Permiso para compartir a través de Bluetooth; Permiso de ubicación aproximada (en modo no continuo).
+Entre las clases de Datos Personales que recoge Atopate, ya sea directamente o a través de terceros, se encuentran: posición geográfica; Datos comunicados durante el uso del servicio; dirección de correo electrónico; Permiso para la cámara; Permiso de ubicación aproximada (en modo continuo); Permiso para compartir a través de Bluetooth; Permiso de ubicación aproximada (en modo no continuo).
 
 La información completa referente a cada categoría de Datos Personales que se recogen se proporciona en las secciones de la presente política de privacidad dedicadas a tal fin o mediante textos explicativos específicos que se muestran antes de la recogida de dichos Datos.  
-Los Datos Personales podrán ser proporcionados libremente por el Usuario o, en caso de los Datos de Uso, serán recogidos automáticamente cuando se utilice esta Aplicación.  
-Todos los Datos solicitados por esta Aplicación son obligatorios y la negativa a proporcionarlos podrá imposibilitar que esta Aplicación pueda proceder a la prestación del Servicio. En los casos en los que esta Aplicación indique específicamente que ciertos Datos no son obligatorios, los Usuarios serán libres de no comunicar tales Datos sin que esto tenga consecuencia alguna sobre la disponibilidad o el funcionamiento del Servicio. Los Usuarios que tengan dudas sobre qué Datos son obligatorios pueden contactar con el Titular.  
-El uso de Cookies - o de otras herramientas de seguimiento - por parte de esta Aplicación o por los titulares de servicios de terceros utilizados por esta Aplicación tiene como finalidad la prestación del Servicio solicitado por el Usuario, además de cualesquiera otras finalidades que se describan en el presente documento y en la Política de Cookies, en caso de estar disponible.  
+Los Datos Personales podrán ser proporcionados libremente por el Usuario o, en caso de los Datos de Uso, serán recogidos automáticamente cuando se utilice Atopate.  
+Todos los Datos solicitados por Atórate son obligatorios y la negativa a proporcionarlos podrá imposibilitar que Atopate pueda proceder a la prestación del Servicio. En los casos en los que Atopate indique específicamente que ciertos Datos no son obligatorios, los Usuarios serán libres de no comunicar tales Datos sin que esto tenga consecuencia alguna sobre la disponibilidad o el funcionamiento del Servicio. Los Usuarios que tengan dudas sobre qué Datos son obligatorios pueden contactar con el Titular.  
+El uso de Cookies - o de otras herramientas de seguimiento - por parte de Atopate o por los titulares de servicios de terceros utilizados por Atopate tiene como finalidad la prestación del Servicio solicitado por el Usuario, además de cualesquiera otras finalidades que se describan en el presente documento y en la Política de Cookies, en caso de estar disponible.  
 
-El Usuario asume la responsabilidad respecto de los Datos Personales de terceros que se obtengan, publiquen o compartan a través de esta Aplicación y declara por la presente que tiene el consentimiento de dichos terceros para proporcionar dichos Datos al Titular.
+El Usuario asume la responsabilidad respecto de los Datos Personales de terceros que se obtengan, publiquen o compartan a través de Atopate y declara por la presente que tiene el consentimiento de dichos terceros para proporcionar dichos Datos al Titular.
 
 
 ## Modalidad y lugar del tratamiento de los Datos recogidos
@@ -59,7 +64,7 @@ El Usuario asume la responsabilidad respecto de los Datos Personales de terceros
 ### Modalidades de Tratamiento
 
 El Titular tratará los Datos de los Usuarios de manera adecuada y adoptará las medidas de seguridad apropiadas para impedir el acceso, la revelación, alteración o destrucción no autorizados de los Datos.  
-El tratamiento de Datos se realizará mediante ordenadores y/o herramientas informáticas, siguiendo procedimientos y modalidades organizativas estrictamente relacionadas con las finalidades señaladas. Además del Titular, en algunos casos podrán acceder a los Datos ciertas categorías de personas autorizadas, relacionadas con el funcionamiento de esta Aplicación (administración, ventas, marketing, departamento jurídico y de administración de sistemas) o contratistas externos que presten servicios al Titular (tales como proveedores externos de servicios técnicos, empresas de mensajería, empresas de hosting, empresas de informática, agencias de comunicación) que serán nombrados por el Titular como Encargados del Tratamiento, si fuera necesario. Se podrá solicitar al Titular en cualquier momento una lista actualizada de dichas personas.
+El tratamiento de Datos se realizará mediante ordenadores y/o herramientas informáticas, siguiendo procedimientos y modalidades organizativas estrictamente relacionadas con las finalidades señaladas. Además del Titular, en algunos casos podrán acceder a los Datos ciertas categorías de personas autorizadas, relacionadas con el funcionamiento de Atopate (administración, ventas, marketing, departamento jurídico y de administración de sistemas) o contratistas externos que presten servicios al Titular (tales como proveedores externos de servicios técnicos, empresas de mensajería, empresas de hosting, empresas de informática, agencias de comunicación) que serán nombrados por el Titular como Encargados del Tratamiento, si fuera necesario. Se podrá solicitar al Titular en cualquier momento una lista actualizada de dichas personas.
 
 ### Bases legales del Tratamiento
 
@@ -103,23 +108,23 @@ Los Usuarios pueden encontrar información detallada sobre tales finalidades del
 
 ## Permisos sobre dispositivos para acceder a Datos Personales
 
-Dependiendo del dispositivo específico del Usuario, esta Aplicación requiere ciertos permisos para acceder a los Datos del dispositivo del Usuario, tal y como se describe a continuación.
+Dependiendo del dispositivo específico del Usuario, Atopate requiere ciertos permisos para acceder a los Datos del dispositivo del Usuario, tal y como se describe a continuación.
 
 Por defecto, el Usuario deberá otorgar estos permisos antes de que se pueda acceder a la información en cuestión. Tras conceder el permiso, el Usuario podrá revocarlo en cualquier momento. Para revocar estos permisos, los Usuarios podrán utilizar las opciones de configuración del dispositivo o bien contactar con el Titular para obtener su ayuda mediante los datos de contacto que aparecen en el presente documento.  
 El procedimiento concreto para controlar los permisos de la aplicación puede depender del dispositivo del Usuario así como del software que utilice.
 
-Debe tenerse en cuenta que la revocación de dichos permisos puede afectar al correcto funcionamiento de esta Aplicación.
+Debe tenerse en cuenta que la revocación de dichos permisos puede afectar al correcto funcionamiento de Atopate.
 
-Si el Usuario otorga cualquiera de los permisos que se relacionan más abajo, autoriza a esta Aplicación a tratar los correspondientes Datos Personales (p.ej. acceder a ellos, modificarlos o eliminarlos).
+Si el Usuario otorga cualquiera de los permisos que se relacionan más abajo, autoriza a Atopate a tratar los correspondientes Datos Personales (p.ej. acceder a ellos, modificarlos o eliminarlos).
 
 ### Permiso de ubicación aproximada (en modo continuo)
 
-Se utiliza para acceder a la ubicación aproximada del dispositivo del Usuario. Esta Aplicación podrá recopilar, utilizar y compartir los datos de ubicación del Usuario para proporcionar servicios basados en la ubicación.
+Se utiliza para acceder a la ubicación aproximada del dispositivo del Usuario. Atopate podrá recopilar, utilizar y compartir los datos de ubicación del Usuario para proporcionar servicios basados en la ubicación. Atopate compartirá información de este tipo a terceros siempre y cuando el usuario indique explícitamente que desea compartirlo y a quien(es).
 
 ### Permiso de ubicación aproximada (en modo no continuo)
 
-Se utiliza para acceder a la ubicación del dispositivo del Usuario. Esta Aplicación podrá recopilar, utilizar y compartir los datos de ubicación del Usuario para proporcionar servicios basados en la ubicación.  
-La ubicación geográfica del Usuario se determina de una manera no continua. Esto supone que es imposible que esta Aplicación averigüe la localización aproximada del Usuario de forma continua.
+Se utiliza para acceder a la ubicación del dispositivo del Usuario. Atopate podrá recopilar, utilizar y compartir los datos de ubicación del Usuario para proporcionar servicios basados en la ubicación.  
+La ubicación geográfica del Usuario se determina de una manera no continua. Esto no supone que es imposible que Atopate averigüe la localización aproximada del Usuario de forma continua.
 
 ### Permiso para compartir a través de Bluetooth
 
@@ -138,11 +143,11 @@ Los Datos Personales se recogen para las siguientes finalidades y utilizando los
 
     ### Interacciones basadas en la localización
 
-    #### Geolocalización (esta Aplicación)
+    #### Geolocalización (Atopate)
 
 
-    Esta Aplicación puede recoger, utilizar y compartir los Datos relativos a la localización geográfica del Usuario, con la finalidad de prestarle servicios basados en dicha localización.  
-    La mayoría de los navegadores y dispositivos proporcionan de modo predefinido medios para desactivar el rastreo geográfico. Si el Usuario ha dado su autorización expresa a tal posibilidad, esta Aplicación podrá recibir información sobre su localización geográfica real.
+    Atopate puede recoger, utilizar y compartir los Datos relativos a la localización geográfica del Usuario, con la finalidad de prestarle servicios basados en dicha localización.  
+    La mayoría de los navegadores y dispositivos proporcionan de modo predefinido medios para desactivar el rastreo geográfico. Si el Usuario ha dado su autorización expresa a tal posibilidad, Atopate podrá recibir información sobre su localización geográfica real.
 
     Datos Personales recogidos: posición geográfica.
 
@@ -151,11 +156,11 @@ Los Datos Personales se recogen para las siguientes finalidades y utilizando los
     ### Permisos sobre dispositivos para acceder a Datos Personales
 
 
-    Esta Aplicación solicita determinados permisos a los Usuarios, que le permiten acceder al dispositivo del Usuario tal como se describe a continuación.
+    Atopate solicita determinados permisos a los Usuarios, que le permiten acceder al dispositivo del Usuario tal como se describe a continuación.
 
-    #### Permisos sobre dispositivos para acceder a Datos Personales (esta Aplicación)
+    #### Permisos sobre dispositivos para acceder a Datos Personales (Atopate)
 
-    Esta Aplicación solicita determinados permisos a los Usuarios, que le permiten acceder al dispositivo del Usuario tal como se describe en este documento.
+    Atopate solicita determinados permisos a los Usuarios, que le permiten acceder al dispositivo del Usuario tal como se describe en este documento.
 
     Datos Personales recogidos: Permiso de ubicación aproximada (en modo continuo); Permiso de ubicación aproximada (en modo no continuo); Permiso para compartir a través de Bluetooth; Permiso para la cámara.
 
@@ -164,8 +169,8 @@ Los Datos Personales se recogen para las siguientes finalidades y utilizando los
     ### Pruebas beta
 
 
-    Este tipo de servicio permite gestionar el acceso de los Usuarios a esta Aplicación, o a partes de la misma, a fin de probar alguna de las funciones o la totalidad de la Aplicación.  
-    El proveedor del servicio podrá, automáticamente, recoger datos relativos a fallos del sistema y a estadísticas relativas a la utilización que haga el Usuario de esta Aplicación, y ello de forma personalmente identificable.
+    Este tipo de servicio permite gestionar el acceso de los Usuarios a Atopate, o a partes de la misma, a fin de probar alguna de las funciones o la totalidad de la Aplicación.  
+    El proveedor del servicio podrá, automáticamente, recoger datos relativos a fallos del sistema y a estadísticas relativas a la utilización que haga el Usuario de Atopate, y ello de forma personalmente identificable.
 
     #### Google Play Store (Google Corporation)
 
@@ -204,16 +209,16 @@ Cualquier solicitud para ejercer los derechos del Usuario puede dirigirse al Tit
 
 ### Defensa jurídica
 
-Los Datos Personales del Usuario podrán ser utilizados para la defensa jurídica del Titular ante un tribunal o en las fases judiciales previas a un posible pleito derivado del uso inapropiado de esta Aplicación o de los Servicios relacionados.  
+Los Datos Personales del Usuario podrán ser utilizados para la defensa jurídica del Titular ante un tribunal o en las fases judiciales previas a un posible pleito derivado del uso inapropiado de Atopate o de los Servicios relacionados.  
 El Usuario declara conocer que el Titular puede ser requerido por las autoridades públicas a fin de revelar Datos Personales.
 
 ### Información adicional acerca de los Datos Personales del Usuario
 
-Además de las informaciones contenidas en esta política de privacidad, esta Aplicación podrá proporcionar al Usuario información adicional y contextual relativa a Servicios específicos o a la recogida y tratamiento de los Datos Personales.
+Además de las informaciones contenidas en esta política de privacidad, Atopate podrá proporcionar al Usuario información adicional y contextual relativa a Servicios específicos o a la recogida y tratamiento de los Datos Personales.
 
 ### Log del sistema y mantenimiento
 
-Por motivos relativos al funcionamiento y mantenimiento, esta Aplicación y cualquier otro servicio, proporcionado por terceros, que se utilice, podrá recoger un registro del sistema; es decir, archivos que registren la interacción con esta Aplicación y que puedan contener Datos Personales, tales como la dirección IP del Usuario.
+Por motivos relativos al funcionamiento y mantenimiento, Atopate y cualquier otro servicio, proporcionado por terceros, que se utilice, podrá recoger un registro del sistema; es decir, archivos que registren la interacción con Atopate y que puedan contener Datos Personales, tales como la dirección IP del Usuario.
 
 ### Información no contenida en esta política de privacidad
 
@@ -221,12 +226,12 @@ Se podrá solicitar en cualquier momento información adicional sobre la recogid
 
 ### Cómo se procesan las solicitudes “Do Not Track”
 
-Esta Aplicación no permite solicitudes “Do Not Track”.  
+Atopate no permite solicitudes “Do Not Track”.  
 Para determinar si cualquiera de los servicios de terceros que utiliza acepta solicitudes “Do Not Track”, por favor lea sus políticas de privacidad.
 
 ### Modificación de la presente política de privacidad
 
-El Titular se reserva el derecho de modificar esta política de privacidad en cualquier momento, notificándolo a los Usuarios a través de esta página y, a ser posible, a través de esta Aplicación y/o de ser técnica y legalmente posible notificando directamente a los Usuarios, en caso de que el Titular cuente con la información de contacto necesaria a tal fin. Se recomienda encarecidamente que revisen esta página con frecuencia, tomando como referencia la fecha de la última actualización indicada al final de la página.  
+El Titular se reserva el derecho de modificar esta política de privacidad en cualquier momento, notificándolo a los Usuarios a través de esta página y, a ser posible, a través de Atopate y/o de ser técnica y legalmente posible notificando directamente a los Usuarios, en caso de que el Titular cuente con la información de contacto necesaria a tal fin. Se recomienda encarecidamente que revisen esta página con frecuencia, tomando como referencia la fecha de la última actualización indicada al final de la página.  
 
 En el caso de que los cambios afectasen a las actividades de tratamiento realizadas en base al consentimiento del Usuario, el Titular deberá obtener, si fuera necesario, el nuevo consentimiento del Usuario.
 
@@ -239,11 +244,11 @@ Constituye un dato personal cualquier información que, directa, indirectamente 
 
 #### Datos de Uso
 
-Las informaciones recogidas de forma automática por esta Aplicación (o por servicios de terceros utilizados por esta Aplicación), podrán incluir: las direcciones IP o nombres de dominio de los ordenadores utilizados por el Usuario que se conecte a esta Aplicación, las direcciones URI (Uniform Resource Identifier), la hora de la solicitud, el método utilizado para realizar la solicitud al servidor, las dimensiones del archivo obtenido en respuesta, el código numérico indicando el estado de la respuesta del servidor (resultado satisfactorio, error, etc.), el país de origen, las características del navegador y del sistema operativo utilizados por el visitante, las diversas coordenadas temporales de la visita (por ejemplo, el tiempo de permanencia en cada una de las páginas) y los detalles relativos al itinerario seguido dentro de la Aplicación, con especial referencia a la secuencia de páginas consultadas, a los parámetros relativos al sistema operativo y al entorno informático del Usuario.
+Las informaciones recogidas de forma automática por Atopate (o por servicios de terceros utilizados por Atopate), podrán incluir: las direcciones IP o nombres de dominio de los ordenadores utilizados por el Usuario que se conecte a Atopate, las direcciones URI (Uniform Resource Identifier), la hora de la solicitud, el método utilizado para realizar la solicitud al servidor, las dimensiones del archivo obtenido en respuesta, el código numérico indicando el estado de la respuesta del servidor (resultado satisfactorio, error, etc.), el país de origen, las características del navegador y del sistema operativo utilizados por el visitante, las diversas coordenadas temporales de la visita (por ejemplo, el tiempo de permanencia en cada una de las páginas) y los detalles relativos al itinerario seguido dentro de la Aplicación, con especial referencia a la secuencia de páginas consultadas, a los parámetros relativos al sistema operativo y al entorno informático del Usuario.
 
 #### Usuario
 
-El individuo que utilice esta Aplicación, quien, a menos que se indique lo contrario deberá coincidir con el Titular de los Datos.
+El individuo que utilice Atopate, quien, a menos que se indique lo contrario deberá coincidir con el Titular de los Datos.
 
 #### Titular de los Datos
 
@@ -255,15 +260,15 @@ La persona física o jurídica, administración pública, agencia o cualquier ot
 
 #### Responsable del Tratamiento (o Titular)
 
-La persona física o jurídica, administración pública, agencia o cualquier otra institución, que actuando en solitario o conjuntamente con otras, determine las finalidades y las medidas del tratamiento de los Datos Personales, incluyendo las medidas de seguridad relativas al funcionamiento y al uso de esta Aplicación. A menos que se especifique lo contrario, el Responsable del Tratamiento es el Titular de esta Aplicación.
+La persona física o jurídica, administración pública, agencia o cualquier otra institución, que actuando en solitario o conjuntamente con otras, determine las finalidades y las medidas del tratamiento de los Datos Personales, incluyendo las medidas de seguridad relativas al funcionamiento y al uso de Atopate. A menos que se especifique lo contrario, el Responsable del Tratamiento es el Titular de Atopate.
 
-#### Esta Aplicación
+#### Atopate
 
 El medio a través del cual se han recogido y tratado los Datos Personales del Usuario.
 
 #### Servicio
 
-El servicio proporcionado por esta Aplicación, tal y como se describe en las definiciones y referencias legales (en caso de estar disponibles) y en esta página o aplicación.
+El servicio proporcionado por Atopate, tal y como se describe en las definiciones y referencias legales (en caso de estar disponibles) y en esta página o aplicación.
 
 #### Unión Europea (o UE)
 
@@ -275,7 +280,7 @@ A menos que se indique lo contrario, todas las referencias hechas a la Unión Eu
 
 Esta política de privacidad se ha redactado en base a las provisiones de múltiples legislaciones, incluyendo los Arts. 13 y14 del Reglamento (UE) 2016/679 (Reglamento general de protección de datos).
 
-Esta política de privacidad se refiere sólo a esta Aplicación, a menos que se indique lo contrario en el presente documento.
+Esta política de privacidad se refiere sólo a Atopate, a menos que se indique lo contrario en el presente documento.
 
 Última revisión: 29 abril 2019
 
