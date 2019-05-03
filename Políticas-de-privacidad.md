@@ -35,9 +35,10 @@ Atopate recoge algunos Datos Personales de sus Usuarios, exclusivos para el func
 
         *   ### App Center
 
-            Datos Personales: Datos comunicados durante el uso del servicio; 
-                              dirección de correo electrónico;
-                              distintas clases de Datos, según se especifica en la Política de Privacidad del servicio
+            Datos Personales: 
+                Datos comunicados durante el uso del servicio; 
+                dirección de correo electrónico;
+                distintas clases de Datos, según se especifica en la Política de Privacidad del servicio
 
 
 
