@@ -33,8 +33,8 @@ Las funcionalidades básicas son:
 - Ruta desde la posición actual del conductor a la del vehículo.
 - Compartir ubicaciones a través de varias aplicaciones, especialmente de mensajería (Whatsapp, Telegram, etc.)
 - Detección de apagado del sistema de localización del vehículo.
-- Visualización en tiempo real de velocidad, consumo y demás datos del vehículo.
 - Mantener un registro de consumo, kilometraje y demás datos tanto del trayecto actual como de los anteriores y visualización de los mismos.
 
-Todo esto se dividirá en dos modos: modo peatón y modo vehículo. 
-Aprovecharemos las tecnologías Bluetooth en algunas de las funcionalidades.
+Todo esto se dividirá en dos modos: modo peatón y modo vehículo, correspondiéndose este último al momento en el que la aplicación está recogiendo la información necesaria mientras el usuario está conduciendo.
+
+Aprovecharemos las tecnologías Bluetooth para recoger los datos del vehículo.
