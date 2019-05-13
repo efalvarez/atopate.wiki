@@ -34,6 +34,7 @@ Las funcionalidades básicas son:
 - Compartir ubicaciones a través de varias aplicaciones, especialmente de mensajería (Whatsapp, Telegram, etc.)
 - Detección de apagado del sistema de localización del vehículo.
 - Mantener un registro de consumo, kilometraje y demás datos tanto del trayecto actual como de los anteriores y visualización de los mismos.
+- Añadir fotografía del lugar de estacionamiento del vehículo
 
 Todo esto se dividirá en dos modos: modo peatón y modo vehículo, correspondiéndose este último al momento en el que la aplicación está recogiendo la información necesaria mientras el usuario está conduciendo.
 
