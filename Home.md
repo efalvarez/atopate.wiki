@@ -38,4 +38,4 @@ Las funcionalidades básicas son:
 
 Todo esto se dividirá en dos modos: modo peatón y modo vehículo, correspondiéndose este último al momento en el que la aplicación está recogiendo la información necesaria mientras el usuario está conduciendo.
 
-Aprovecharemos las tecnologías de Bluetooth para recoger los datos del vehículo y la geolocalización del vehículo 
+Aprovecharemos las tecnologías de Bluetooth para recoger los datos del vehículo y la geolocalización del dispositivo móvil para establecer las posiciones del vehículo
